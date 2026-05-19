@@ -221,7 +221,6 @@ I enjoy building practical AI solutions and continuously learning new technologi
 https://github.com/Prasoon-Kumar107
 
 ## 💼 LinkedIn
-Add your LinkedIn profile link here
 https://www.linkedin.com/in/prasoonkumar107
 
 ---
